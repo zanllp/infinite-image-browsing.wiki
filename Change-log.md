@@ -1,7 +1,7 @@
 [跳到中文](#中文)
 # English
 ## 2023-7-28
-### Refactoring Walk Functionality
+### Refactored the walk functionality
 The original walk function only supported a file structure with two levels of folders. I refactored this functionality so that it no longer has any requirements on the folder structure. Additionally, you no longer need to worry about the size of the folders significantly impacting the speed, as everything is loaded on demand.
 
 In addition to the homepage, you can also enable the walk function in the folder's right-click menu.
