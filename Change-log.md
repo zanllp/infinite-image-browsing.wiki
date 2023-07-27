@@ -1,5 +1,13 @@
-# English
 [跳到中文](#中文)
+# English
+## 2023-7-28
+### Refactoring Walk Functionality
+The original walk function only supported a file structure with two levels of folders. I refactored this functionality so that it no longer has any requirements on the folder structure. Additionally, you no longer need to worry about the size of the folders significantly impacting the speed, as everything is loaded on demand.
+
+In addition to the homepage, you can also enable the walk function in the folder's right-click menu.
+
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/03785079-9bb4-40af-8d4e-df6c16628349)
+
 ## 2023-7-23
 ### Add support for specialized access control paths and permissions
 ```.env
@@ -197,6 +205,21 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+## 2023-7-27
+### 重构walk功能
+原有的walk仅支持2级的文件夹速度，我重构了这个功能现在对文件夹结构不再有要求。并且你不需要担心文件夹的大小会影响太多速度，一切都是按需加载。
+除了首页外你还在文件夹右键菜单里面开启walk功能。
+
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/03785079-9bb4-40af-8d4e-df6c16628349)
+
+## 2023-7-23
+### 增加特化访问控制路径和权限的支持
+```.env
+IIB_ACCESS_CONTROL=enable
+IIB_ACCESS_CONTROL_ALLOWED_PATHS=save,extra
+IIB_ACCESS_CONTROL_PERMISSION=read-only
+```
+有关更多详细信息，请参见 [https://github.com/zanllp/sd-webui-infinite-image-browsing/blob/main/.env.example ↗](https://github.com/zanllp/sd-webui-infinite-image-browsing/blob/main/.env.example)。
 ## 2023-7-22
 ### 新增批量下载功能，支持从其他页面收集选中图片进行打包下载和归档
 
@@ -353,3 +376,4 @@ https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/4dbf0
 当你从其他地方返回拓展时触发
 ### 2.图像搜索支持自动检测索引过期
 触发时机同上，过期了会出现索引更新的按钮点一下就能更新了
+
