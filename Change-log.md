@@ -1,0 +1,355 @@
+# English
+[跳到中文](#中文)
+## 2023-7-23
+### Add support for specialized access control paths and permissions
+```.env
+IIB_ACCESS_CONTROL=enable
+IIB_ACCESS_CONTROL_ALLOWED_PATHS=save,extra
+IIB_ACCESS_CONTROL_PERMISSION=read-only
+```
+For more details, please refer to https://github.com/zanllp/sd-webui-infinite-image-browsing/blob/main/.env.example.
+## 2023-7-22
+### Add batch download feature, support collecting selected images from other pages for download and archiving
+
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/94adc089-1e86-4915-931e-78c15e8bcdef
+
+
+## 2023-7-21
+### IIb layout has been readjusted to perfectly fill the space excluding the top tab
+This fundamentally avoids the existence of double scroll bars, which used to rely on "open in new tab" to solve. I believe this can bring a significant improvement to the experience.
+
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/43023b1e-a5c8-4460-844a-a6d82ceda99e)
+
+## 2023-7-19
+### Improved custom tag display for better user experience. 
+Allowing you to directly see which custom tags have been added. Currently set to activate only when the grid cell width is 
+ more than 128px .
+
+
+<img width="927" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/50aeb7f2-74f3-46fd-ae29-9c438c061c23">
+<img width="493" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/0810000e-7d0b-48b2-a6df-22293c730bfd">
+
+
+## 2023-7-17
+### Added support for Lyco
+![XR11935Y71XP@ZE2$O(9`RV](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/7838c278-a941-4372-8476-6e3a96c7ce10)
+
+### Added support for send to openOutpaint and for using send to ControlNet in a separate tab.
+
+
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/d89e7408-38a7-4eeb-84d1-cdcd01f090c9
+
+## 2023-7-16
+### Added new feature: copying files and creating folders.
+<img width="1471" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/8c093288-133a-4969-9c37-352a848bed59">
+<img width="455" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/e3cf3e0f-71f5-4a56-ad24-f9d497412b74">
+
+
+## 2023-7-14
+
+### Added support for custom grid image size
+
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/ac1519a2-1271-4f47-8912-a4d023bf669b
+
+
+## 2023-7-10
+Added support for using Ctrl+A to select all
+## 2023-7-8
+### The desktop app version has been released
+see  https://github.com/zanllp/sd-webui-infinite-image-browsing/releases/tag/v0.0.1 for more infomation.
+<img width="1727" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/cfe1907b-2dcd-49d7-a3f2-630760c60c25">
+
+## 2023-6-28
+### Added the `--sd_webui_path_relative_to_config` parameter 
+```
+--sd_webui_path_relative_to_config
+                        Use the file path of the sd_webui_config file as the base for all relative paths provided within the sd_webui_config file.
+```
+Added the `--sd_webui_path_relative_to_config` parameter to solve the issue of unexpected behavior of relative paths in the input "config.json".
+```bash
+python app.py --sd_webui_config="C:\Users\zanllp\Desktop\stable-diffusion-webui\config.json" --port=7866 --sd_webui_path_relative_to_config
+```
+## 2023-6-27
+### Added display of some basic information.
+
+
+<img width="830" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/541bb538-42a2-4c78-b175-1b0d5636a1a2">
+
+## 2023-6-26
+### Added image comparison feature similar to imgsli
+
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/bedf1218-838c-49ce-9899-64e6ef34e01c
+
+
+
+## 2023-6-24
+### added support for opening folder via URL query params
+```
+http://127.0.0.1:7866/?action=open&path=extra
+http://127.0.0.1:7866/?action=open&path=save
+http://127.0.0.1:7866/?action=open&path=txt2img
+http://127.0.0.1:7866/?action=open&path=img2img
+http://127.0.0.1:7866/?action=open&path=C:\Users\zanllp\Desktop\sd-remote-save
+```
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/c03a9c00-1f4f-40b1-8aff-f23fedd4181d
+
+
+
+### Improve the user experience of using the path bar
+
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/aa3d8e4b-6eac-43f6-8891-121fdc5115f5
+
+
+## 2023-6-18
+### Support adding Extra paths to Quick Move through CLI.
+
+
+```bash
+python app.py --extra_paths /path/to/img/dir/1  /path/to/img/dir/2
+```
+
+## 2023-6-17
+### Added default sorting method and viewing mode to global settings.
+<img width="1913" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/bab67ef8-b1ff-4ac1-87af-81ea192338eb">
+
+## 2023-6-10
+### Added access control to ensure data security
+By default, it is automatically enabled when the file system can be accessed externally. For a more detailed introduction, please [click here](https://github.com/zanllp/sd-webui-infinite-image-browsing/blob/main/.env.example)
+<img width="1352" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/d6e78bbd-df86-4df1-9856-0f4bff021ae6">
+
+## 2023-6-1
+### Two new methods added to open the context menu
+If you don't need to view generation information, I recommend collapsing the panel.
+
+<img width="599" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/f26abe8c-7a76-45c3-9d7f-18ae8b6b6a91">
+
+
+<img width="227" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/f2005ad3-2d3b-4fa7-b3e5-bc17f26f7e19">
+
+### Support for more shortcut key operations
+
+### Enhanced display of current folder location
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/eb2b1f87-a109-4b31-be09-a3afb6eb17d2)
+
+## 2023-5-30
+### Support custom shortcut keys for deletion and favoriting
+See demo at #159.
+
+## 2023-5-27
+### Added `Send to ControlNet `
+<img width="445" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/7d7f6be0-6c8b-430a-b18f-3c05415bb0c9">
+
+
+## 2023-5-24
+### Added support for authentication
+You just need to create a `.env` file under the root directory of this extension and enter your key.
+<img width="298" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/0d2b4e14-b50b-4d08-b031-d89376538fb8">
+Then you will be prompted to enter your key when you open the extension.
+<img width="546" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/c8a8b66f-e1a3-45dd-82bb-ddb4bc87fdd7">
+
+If the authentication fails, all your requests will be rejected.
+## 2023-5-22
+## Add support for German language
+Thanks to @KominoStyle for the contribution
+## 2023-5-21
+## Support for collapsing tag list
+
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/4dbf051e-4b4d-4148-964d-1dd99fe9c9aa
+## Support adding current folder to quick move and search scan path
+
+After adding, it will be possible to tag images in this folder and search for them using the search function.
+
+Please add only necessary search scopes to avoid slow index updates.
+<img width="533" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/690b294a-10ae-47ef-b46c-abd786e326ef">
+
+
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/8ad135c2-5757-41d7-a8a2-36afc933b297)
+
+
+## Support open with Local File Browser
+In the right-click menu and the "More" menu in the upper right corner.
+
+## 2023-5-18
+### Introducing a new caching control mechanism
+
+The good news is that it is no longer necessary to set the file name pattern separately, and this extension can now detect and ignore expired image cache in a timely manner.
+
+The bad news is that all previous cache will need to be regenerated.
+
+
+## 2023-5-16
+### Add fuzzy search, supports searching by a part of the filename or generated information
+
+The existing tag search is powerful and can perform precise filtering, but it is powerless for some natural language prompts. Fuzzy search is added as a supplement to address this issue.
+## 2023-5-14
+### 1. Support for using 'send to' in a tab opened with 'open in new tab'
+Thanks to @wfjsw for the contribution
+### 2. Advanced search support
+Similar to Google, check it out at https://www.google.com/advanced_search
+
+<img width="1109" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/62d1ffe3-2d1f-4449-803a-970273753855">
+
+## 2023-5-12
+### 1. Tree structure support for viewing with automatic refresh
+When you return to the extension from elsewhere triggers. see https://github.com/zanllp/sd-webui-infinite-image-browsing/issues/120
+### 2. Image search support for automatic detection of expired indexes
+Triggered under the same circumstances as above, there will be a button to update the index when it expires.
+
+
+# 中文
+## 2023-7-22
+### 新增批量下载功能，支持从其他页面收集选中图片进行打包下载和归档
+
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/94adc089-1e86-4915-931e-78c15e8bcdef
+## 2023-7-21
+### 重新调整了IIb的布局，让它能够刚好占满除顶部tab以外的空间
+从根本上避免了双重滚动条的存在，以前都是依赖于“在新tab打开”来解决这个事情，我认为这能够给体验带来个非常大的进步
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/43023b1e-a5c8-4460-844a-a6d82ceda99e)
+
+## 2023-7-19
+### 改进自定义tag的用户体验
+允许你直接看到添加了哪些自定义的tag。目前设定在网格宽度在128px以上时才启用
+
+
+<img width="927" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/50aeb7f2-74f3-46fd-ae29-9c438c061c23">
+<img width="493" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/0810000e-7d0b-48b2-a6df-22293c730bfd">
+
+## 2023-7-17
+### 新增对lyco的支持
+![XR11935Y71XP@ZE2$O(9`RV](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/7838c278-a941-4372-8476-6e3a96c7ce10)
+### 支持发送到openOutpaint 和在单独tab使用 发送到ControlNet
+
+
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/d89e7408-38a7-4eeb-84d1-cdcd01f090c9
+## 2023-7-16
+### 新功能：创建文件夹和复制文件
+<img width="1471" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/8c093288-133a-4969-9c37-352a848bed59">
+<img width="455" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/e3cf3e0f-71f5-4a56-ad24-f9d497412b74">
+
+## 2023-7-14
+
+### 支持自定义网格图像尺寸
+
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/ac1519a2-1271-4f47-8912-a4d023bf669b
+
+## 2023-7-10
+支持使用ctrl+a全选
+## 2023-7-8
+### 桌面app版本发布
+详情见  https://github.com/zanllp/sd-webui-infinite-image-browsing/releases/tag/v0.0.1  
+<img width="1727" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/cfe1907b-2dcd-49d7-a3f2-630760c60c25">
+## 2023-6-28
+### 添加了 `--sd_webui_path_relative_to_config` 参数 
+
+```
+--sd_webui_path_relative_to_config
+                        Use the file path of the sd_webui_config file as the base for all relative paths provided within the sd_webui_config file.
+```
+
+添加了 `--sd_webui_path_relative_to_config` 参数用于 解决输入的"config.json"文件内部的相对路径表现不符合预期的行为
+```bash
+python app.py --sd_webui_config="C:\Users\zanllp\Desktop\stable-diffusion-webui\config.json" --port=7866 --sd_webui_path_relative_to_config
+```
+## 2023-6-27
+### 添加了一些基础信息的显示
+
+
+<img width="830" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/541bb538-42a2-4c78-b175-1b0d5636a1a2">
+
+## 2023-6-26
+### 添加了类似imgsli的图像比较功能
+
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/bedf1218-838c-49ce-9899-64e6ef34e01c
+
+## 2023-6-24
+### 支持通过url query params直接打开文件夹
+```
+http://127.0.0.1:7866/?action=open&path=extra
+http://127.0.0.1:7866/?action=open&path=save
+http://127.0.0.1:7866/?action=open&path=txt2img
+http://127.0.0.1:7866/?action=open&path=img2img
+http://127.0.0.1:7866/?action=open&path=C%3A%2FUsers%2Fzanllp%2FDesktop%2Fstable-diffusion-webui%2Flog%2Fimages
+```
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/c03a9c00-1f4f-40b1-8aff-f23fedd4181d
+
+## 2023-6-24
+### 改善路径栏的使用体验
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/aa3d8e4b-6eac-43f6-8891-121fdc5115f5
+
+
+### 支持通过cli添加额外路径到快速移动
+```bash
+python app.py --extra_paths /path/to/img/dir/1  /path/to/img/dir/2
+```
+## 2023-6-17
+### 全局设置新增默认排序方法和默认显示模式 
+<img width="1071" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/d66bf986-b7ae-42fa-a3fc-d0551b434d03">
+
+## 2023-6-10
+### 新增访问控制模式，以确保数据安全
+默认在文件系统可能会被外部访问到时自动启用. [ 点这里查看更多](https://github.com/zanllp/sd-webui-infinite-image-browsing/blob/main/.env.example)
+<img width="1352" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/d6e78bbd-df86-4df1-9856-0f4bff021ae6">
+
+## 2023-6-1
+### 新增两种打开上下文菜单的方法
+如果不需要生成信息我推荐将面板收起
+<img width="599" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/f26abe8c-7a76-45c3-9d7f-18ae8b6b6a91">
+
+
+<img width="227" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/f2005ad3-2d3b-4fa7-b3e5-bc17f26f7e19">
+
+### 支持更多快捷键操作
+### 增强当前文件夹位置显示
+
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/eb2b1f87-a109-4b31-be09-a3afb6eb17d2)
+
+## 2023-5-30
+### 支持使用自定义快捷键进行删除和收藏
+演示见 #159
+## 2023-5-27
+### 新增`发送到ControlNet`
+<img width="269" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/aaea68ce-d09f-43fc-b975-889b00437e1f">
+
+### 2023-5-24
+### 添加了对身份验证的支持
+你只需要在插件下面创建一个.env，输入你的key。
+<img width="298" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/0d2b4e14-b50b-4d08-b031-d89376538fb8">
+然后在你打开时就会要求你输入了
+<img width="546" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/0195a541-bdcc-47be-ac9a-e8c697aced1d">
+如果没有验证超过，会拒绝掉你的所有请求
+
+## 2023-5-21
+## tag列表支持展开收起
+
+
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/4dbf051e-4b4d-4148-964d-1dd99fe9c9aa
+
+
+## 支持添加当前文件夹到快速移动和搜索扫描路径
+
+添加后允许对这里的图像也进行打标签，使用搜索也能搜出这边的图像了。
+
+尽可能只添加需要的搜索范围，避免索引更新较慢。
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/90430e05-4ab1-4fcd-ac84-775f19915b9c)
+<img width="299" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/4a502e4f-83a3-46fd-8f76-3954159da3f9">
+## 支持使用文件浏览器打开当前文件夹
+在右键菜单和右上角的“更多”里面
+## 2023-5-18
+### 引入新的缓存控制机制
+好消息是不再需要单独设置也能及时发现并忽略掉过期的缓存。 坏消息是是之前的缓存都需要重新生成 
+## 2023-5-16
+### 新增模糊搜索，支持使用文件名或者生成信息的部分来进行搜索
+原有的tag搜索很强大，可以进行很精确的匹配筛选，但对一些自然语言的prompt无能为力，新增模糊搜索作为补充
+## 2023-5-14
+### 1.支持在使用’在新tab打开‘打开的tab使用'发送到'
+感谢 @wfjsw  的贡献
+### 2. 支持高级搜索
+和谷歌的差不多 https://www.google.com/advanced_search
+
+<img width="1109" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/ee86fb4d-7f9c-421f-8346-fa2ecda2d18a">
+
+## 2023-5-12
+### 1.使用树状图结构视图进行查看时支持自动刷新
+当你从其他地方返回拓展时触发
+### 2.图像搜索支持自动检测索引过期
+触发时机同上，过期了会出现索引更新的按钮点一下就能更新了
