@@ -1,5 +1,19 @@
 [跳到中文](#中文)
 # English
+## 2023-7-30
+### Added more convenient operations
+#### Open the current folder with walk mode
+<img width="344" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/8f137dfd-cf3c-47f2-af80-7aa2af9de644">
+
+#### Copy only positive prompts
+<img width="1235" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/b1ce8034-7bd0-4c14-96d0-4f8d357808fa">
+
+#### Ability to directly delete an item from the quick move list on the home page, supports clearing "recent"
+
+<img width="1526" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/0d54bc12-9d67-4057-ad12-7dea646e52ee">
+
+### Basic support for ComfyUI has been implemented
+Details can be found at https://github.com/zanllp/sd-webui-infinite-image-browsing/issues/202
 ## 2023-7-28
 ### Refactored the walk mode
 The original walk function only supported a file structure with two levels of folders. I refactored this functionality so that it no longer has any requirements on the folder structure. Additionally, you no longer need to worry about the size of the folders significantly impacting the speed, as everything is loaded on demand.
@@ -205,6 +219,23 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+
+## 2023-7-30
+### 新增更多便利的操作
+#### 使用walk模式打开当前文件夹
+<img width="344" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/8f137dfd-cf3c-47f2-af80-7aa2af9de644">
+
+#### 仅复制正向的提示词
+
+
+<img width="1235" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/b1ce8034-7bd0-4c14-96d0-4f8d357808fa">
+
+#### 可以直接在首页删除快速移动列表的某一项，支持清理`最近`
+
+<img width="1526" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/0d54bc12-9d67-4057-ad12-7dea646e52ee">
+
+### 实现了对ComfyUI的一些基础支持
+详情看 https://github.com/zanllp/sd-webui-infinite-image-browsing/issues/202
 ## 2023-7-27
 ### 重构walk功能
 原有的walk仅支持2级的文件夹速度，我重构了这个功能现在对文件夹结构不再有要求。并且你不需要担心文件夹的大小会影响太多速度，一切都是按需加载。
