@@ -1,5 +1,9 @@
 [跳到中文](#中文)
 # English
+## 2023-8-9
+### Allows you to delete a single image without confirmation
+<img width="916" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/9a7a8a62-46ce-4389-829c-62803eaf76fd">
+
 ## 2023-7-30
 ### More intuitive tag management
 Color assignment based on text hash
@@ -225,7 +229,8 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
-
+### 允许你删除单张图片而无需确认
+<img width="473" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/39b735a6-2317-40c6-b964-bd4dddcf968d">
 ## 2023-7-30
 ### 更直观的tag管理
 基于文本hash分配颜色
