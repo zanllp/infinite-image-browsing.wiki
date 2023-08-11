@@ -230,14 +230,20 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 # 中文
 ### 允许你删除单张图片而无需确认
+
 <img width="473" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/39b735a6-2317-40c6-b964-bd4dddcf968d">
+
 ## 2023-7-30
 ### 更直观的tag管理
 基于文本hash分配颜色
+
 ![LBTXK}1Y$HEI V{R8JIKM 0](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/0b4e6300-552e-44e8-b43d-c2412a32ce35)
+
 ### 新增更多便利的操作
 #### 使用walk模式打开当前文件夹
+
 <img width="344" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/8f137dfd-cf3c-47f2-af80-7aa2af9de644">
+
 
 #### 仅复制正向的提示词
 
