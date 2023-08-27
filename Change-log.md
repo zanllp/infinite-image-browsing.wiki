@@ -1,5 +1,8 @@
 [跳到中文](#中文)
 # English
+## 2023-8-27
+### If IIB is not running in a separate browser tab, then it will only send the file to the page it resides on. 
+Related issue [#385](https://github.com/zanllp/sd-webui-infinite-image-browsing/issues/385).
 ## 2023-8-9
 ### Allows you to delete a single image without confirmation
 <img width="916" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/9a7a8a62-46ce-4389-829c-62803eaf76fd">
@@ -229,6 +232,14 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+
+
+## 2023-8-27
+
+### 如果IIB不是运行在一个单独的浏览器tab中的话，那么它将只会把文件发送到它所在的页面
+
+相关issue [#385](https://github.com/zanllp/sd-webui-infinite-image-browsing/issues/385)
+
 ### 允许你删除单张图片而无需确认
 
 <img width="473" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/39b735a6-2317-40c6-b964-bd4dddcf968d">
