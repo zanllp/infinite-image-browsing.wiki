@@ -1,5 +1,12 @@
 [跳到中文](#中文)
 # English
+## 2023-8-31
+### Add a new way to add tags
+
+Clicking on the 'heart' icon or the tag list should both allow users to add tags to the image. 
+
+<img width="266" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/393925dc-8ac7-4e1a-a044-c983805a0b0c">
+
 ## 2023-8-27
 ### If IIB is not running in a separate browser tab, then it will only send the file to the page it resides on. 
 Related issue [#385](https://github.com/zanllp/sd-webui-infinite-image-browsing/issues/385).
@@ -233,6 +240,11 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 # 中文
 
+## 2023-8-31
+### 新增一个添加tag方式
+点击”爱心“ 图标或者tag列表都能给图片添加tag
+
+<img width="266" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/393925dc-8ac7-4e1a-a044-c983805a0b0c">
 
 ## 2023-8-27
 
