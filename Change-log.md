@@ -1,5 +1,8 @@
 [跳到中文](#中文)
 # English
+## 2023-9-1
+### Change image search to use pagination based on cursor instead of fixed maximum of 500 images. 
+The modifications for this update include "Image Search" and "Fuzzy Search."
 ## 2023-8-31
 ### Add a new way to add tags
 
@@ -239,7 +242,9 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
-
+## 2023-9-1
+### 图像搜索获取的图片从固定最大500个改成基于cursor的分页加载形式
+本次修改包括”图像搜索“和”模糊搜索“
 ## 2023-8-31
 ### 新增一个添加tag方式
 点击”爱心“ 图标或者tag列表都能给图片添加tag
