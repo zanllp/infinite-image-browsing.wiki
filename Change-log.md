@@ -1,5 +1,9 @@
 [跳到中文](#中文)
 # English
+## 2023-9-8
+### Add Traditional Chinese i18n support
+<img width="343" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/932088f3-858e-45e6-9594-f01bbe725724">
+
 ## 2023-9-1
 ### Change image search to use pagination based on cursor instead of fixed maximum of 500 images. 
 The modifications for this update include "Image Search" and "Fuzzy Search."
@@ -242,6 +246,10 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+## 2023-9-8
+### 支持繁体中文
+<img width="343" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/932088f3-858e-45e6-9594-f01bbe725724">
+
 ## 2023-9-1
 ### 图像搜索获取的图片从固定最大500个改成基于cursor的分页加载形式
 本次修改包括”图像搜索“和”模糊搜索“
