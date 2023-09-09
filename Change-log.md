@@ -1,5 +1,9 @@
 [跳到中文](#中文)
 # English
+## 2023-9-10
+### Added support for custom walk mode folder path
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/d001e86c-e5d5-4cdd-92b7-7914a5c75f52)
+
 ## 2023-9-8
 ### Add Traditional Chinese i18n support
 <img width="343" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/932088f3-858e-45e6-9594-f01bbe725724">
@@ -246,6 +250,10 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+## 2023-9-10
+### 支持自定义walk模式的路径
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/d001e86c-e5d5-4cdd-92b7-7914a5c75f52)
+
 ## 2023-9-8
 ### 支持繁体中文
 <img width="343" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/932088f3-858e-45e6-9594-f01bbe725724">
