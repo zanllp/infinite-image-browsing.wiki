@@ -1,5 +1,9 @@
 [跳到中文](#中文)
 # English
+## 2023-9-23
+### Add support for using regular expressions in fuzzy search
+<img width="466" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/51a489b3-08ab-4c98-b171-df105f53e46b">
+
 ## 2023-9-12
 ### Added support for video playback
 
@@ -256,6 +260,10 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+## 2023-9-23
+### 模糊搜索添加正则式支持
+<img width="466" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/51a489b3-08ab-4c98-b171-df105f53e46b">
+
 ## 2023-9-12
 ### 支持视频播放
 
