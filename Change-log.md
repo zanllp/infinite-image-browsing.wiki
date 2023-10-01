@@ -1,5 +1,12 @@
 [跳到中文](#中文)
 # English
+## 2023-10-1
+### Support removing unused tags by rebuilding image index
+
+<img width="943" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/b190963b-3a30-47cd-915e-48780af62d32">
+
+<img width="414" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/3ec986a2-6612-4b9c-a56c-d2547730654c">
+
 ## 2023-9-23
 ### Add support for using regular expressions in fuzzy search
 
@@ -261,6 +268,15 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+
+## 2023-10-1
+### 支持重建图像索引来移除无用的tag
+
+<img width="943" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/b190963b-3a30-47cd-915e-48780af62d32">
+
+<img width="414" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/3ec986a2-6612-4b9c-a56c-d2547730654c">
+
+
 ## 2023-9-23
 ### 模糊搜索添加正则式支持
 
