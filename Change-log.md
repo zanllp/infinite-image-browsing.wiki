@@ -1,5 +1,11 @@
 [跳到中文](#中文)
 # English
+## 2023-10-29
+### Support batch adding/removing tags to images
+
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/8a3382bf-7b98-4f15-96f0-fbad9cd5ee97
+
+
 ## 2023-10-1
 ### Support removing unused tags by rebuilding image index
 
@@ -268,6 +274,9 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+## 2023-10-29
+### 支持给图像批量添加tag和移除tag
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/8a3382bf-7b98-4f15-96f0-fbad9cd5ee97
 
 ## 2023-10-1
 ### 支持重建图像索引来移除无用的tag
