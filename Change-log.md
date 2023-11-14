@@ -1,5 +1,14 @@
 [跳到中文](#中文)
 # English
+## 2023-11-15
+### Added support for searching within a specified folder.Removed the requirement for exact matching during searches. 
+
+<img width="961" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/b45e5193-ea18-4882-b334-037da51a03eb">
+
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/35347107-dd0c-403a-b6ed-576a3a1edcc2
+
+
+
 ## 2023-10-29
 ### Support batch adding/removing tags to images
 
@@ -274,6 +283,13 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+
+## 2023-11-15
+### 支持在指定文件夹内进行搜索，并且搜索时不再要求精确匹配
+<img width="961" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/b45e5193-ea18-4882-b334-037da51a03eb">
+
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/35347107-dd0c-403a-b6ed-576a3a1edcc2
+
 ## 2023-10-29
 ### 支持给图像批量添加tag和移除tag
 https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/8a3382bf-7b98-4f15-96f0-fbad9cd5ee97
