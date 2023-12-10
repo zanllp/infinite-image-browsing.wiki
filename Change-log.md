@@ -1,5 +1,10 @@
 [跳到中文](#中文)
 # English
+## 2023-12-11
+### Add support for opening page in new tab or side on the start page
+Context Menu
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/aca45f77-2722-4437-9d20-85d0b84bcb43)
+
 ## 2023-11-15
 ### Added support for searching within a specified folder.Removed the requirement for exact matching during searches. 
 
@@ -283,6 +288,12 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+
+## 2023-12-11
+### 在启动页打开页面支持打开到新tab或者侧边
+右键菜单
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/aca45f77-2722-4437-9d20-85d0b84bcb43)
+
 
 ## 2023-11-15
 ### 支持在指定文件夹内进行搜索，并且搜索时不再要求精确匹配
