@@ -1,5 +1,21 @@
 [跳到中文](#中文)
 # English
+## 2024-1-24
+### Support manual control of dark mode
+<img width="562" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/cfcbedd8-c981-430e-97ed-617617141baa">
+
+### Support floating information panel for viewing structured prompts
+Thanks to @fg-uulm for the contribution
+
+<img width="1037" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/b14226f8-00f1-48ff-bc50-154b456aa528">
+
+### Support simultaneous comparison of prompts during image comparison
+
+Thanks to @fg-uulm for the contribution
+
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/6980604d-d106-4527-9b54-d1882cb351f1)
+
+
 ## 2023-12-11
 ### Add support for opening page in new tab or side on the start page
 Context Menu
@@ -288,7 +304,17 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+## 2024-1-24
+### 支持手动控制深色模式
+<img width="562" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/cfcbedd8-c981-430e-97ed-617617141baa">
 
+### 支持浮动信息面板支持查看结构化Prompt
+感谢 @fg-uulm 的贡献
+<img width="1037" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/b14226f8-00f1-48ff-bc50-154b456aa528">
+### 支持图像比较时同时支持比较Prompt
+感谢 @fg-uulm 的贡献
+
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/ad2f329d-59e0-446b-af1d-700675e31100)
 ## 2023-12-11
 ### 在启动页打开页面支持打开到新tab或者侧边
 右键菜单
