@@ -1,5 +1,20 @@
 [跳到中文](#中文)
 # English
+
+## 2024-3-15
+### Add Support for WebUI's --subpath Option 
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/ebd3c77f-f040-48c8-8227-539bac770046)
+
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/ae0e9e35-c1df-449b-8c74-b47798a27d0f)
+###  Add more isolation mechanisms and export functions for easier use as a library
+https://github.com/zanllp/sd-webui-infinite-image-browsing/blob/main/vue/usage.md
+## 2024-3-3
+### Change indicators in grid view to determine which parameters were changed between images
+Thanks to @fg-uulm for the contribution
+
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/e71bc957-1cb8-478a-8891-4a57edb4a531)
+
+
 ## 2024-1-24
 ### Support manual control of dark mode
 <img width="562" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/cfcbedd8-c981-430e-97ed-617617141baa">
@@ -304,6 +319,21 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+
+## 2024-3-15
+### 支持sd webui的 --subpath 选项
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/ebd3c77f-f040-48c8-8227-539bac770046)
+
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/ae0e9e35-c1df-449b-8c74-b47798a27d0f)
+###  导出更多函数支持方便控制IIB
+https://github.com/zanllp/sd-webui-infinite-image-browsing/blob/main/vue/usage.md
+## 2024-3-3
+### 添加网格视图中的更改指示器，以确定图像之间更改了哪些参数
+Thanks to @fg-uulm for the contribution
+
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/e71bc957-1cb8-478a-8891-4a57edb4a531)
+
+
 ## 2024-1-24
 ### 支持手动控制深色模式
 <img width="562" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/cfcbedd8-c981-430e-97ed-617617141baa">
