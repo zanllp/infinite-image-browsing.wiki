@@ -1,5 +1,14 @@
 [跳到中文](#中文)
 # English
+## 2024-3-21
+### Added support for opening files with the system default application and saving selected file information as JSON
+
+<img width="939" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/170e86cc-3d6c-4795-871e-e00c2f11d8d3">
+
+<img width="1593" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/e4c8095c-6017-4131-883e-68565378f403">
+
+<img width="822" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/826648ff-00df-4dee-988e-4e7c8d321562">
+
 
 ## 2024-3-15
 ### Add Support for WebUI's --subpath Option 
@@ -319,6 +328,17 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+
+
+## 2024-3-21
+### 支持使用系统默认应用打开文件，支持保存选中的文件信息
+
+<img width="939" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/170e86cc-3d6c-4795-871e-e00c2f11d8d3">
+
+<img width="1593" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/e4c8095c-6017-4131-883e-68565378f403">
+
+<img width="822" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/826648ff-00df-4dee-988e-4e7c8d321562">
+
 
 ## 2024-3-15
 ### 支持sd webui的 --subpath 选项
