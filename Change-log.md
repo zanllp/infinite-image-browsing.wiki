@@ -1,5 +1,12 @@
 [跳到中文](#中文)
 # English
+## 2024-3-22
+### Add support for video streaming, video thumbnail generation, video search functionality, and video tagging
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/ed8967c2-56c2-46ef-b8d6-577ded932761)
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/20a45b0b-0605-43bf-b973-1a3afeba7659)
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/b675b959-09c8-49b2-91ff-322131cf7e2f)
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/04866813-b5fc-4e7a-be9b-9e808364013c)
+
 ## 2024-3-21
 ### Added support for opening files with the system default application and saving selected file information as JSON
 
@@ -329,6 +336,12 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 # 中文
 
+### 支持视频流式，视频封面自动生成，视频搜索，以及给视频打标签 
+
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/ed8967c2-56c2-46ef-b8d6-577ded932761)
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/20a45b0b-0605-43bf-b973-1a3afeba7659)
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/b675b959-09c8-49b2-91ff-322131cf7e2f)
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/04866813-b5fc-4e7a-be9b-9e808364013c)
 
 ## 2024-3-21
 ### 支持使用系统默认应用打开文件，支持保存选中的文件信息
