@@ -1,5 +1,12 @@
 [跳到中文](#中文)
 # English
+## 2024-3-27
+### Added support for Fooocus
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/1e43e4dd-23e3-4679-b749-635391fe5eb8)
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/7b88bacd-e011-44f5-9c9c-7582f43297d2)
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/638af745-ee4a-4134-af1b-18118afcb837)
+
+
 ## 2024-3-22
 ### Add support for video streaming, video thumbnail generation, video search functionality, and video tagging
 ![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/ed8967c2-56c2-46ef-b8d6-577ded932761)
@@ -335,6 +342,11 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+### 支持Fooocus
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/1e43e4dd-23e3-4679-b749-635391fe5eb8)
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/7b88bacd-e011-44f5-9c9c-7582f43297d2)
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/638af745-ee4a-4134-af1b-18118afcb837)
+
 
 ### 支持视频流式，视频封面自动生成，视频搜索，以及给视频打标签 
 
