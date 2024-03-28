@@ -1,5 +1,11 @@
 [跳到中文](#中文)
 # English
+## 2024-3-28
+### Support Keep Multi-selected
+
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/823c9c8b-decb-4830-95d4-4b1f01ea298e
+
+
 ## 2024-3-27
 ### Added support for Fooocus
 ![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/1e43e4dd-23e3-4679-b749-635391fe5eb8)
@@ -342,6 +348,15 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+
+
+## 2024-3-28
+### 支持保留多选
+
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/823c9c8b-decb-4830-95d4-4b1f01ea298e
+
+
+
 ### 支持Fooocus
 ![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/1e43e4dd-23e3-4679-b749-635391fe5eb8)
 ![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/7b88bacd-e011-44f5-9c9c-7582f43297d2)
