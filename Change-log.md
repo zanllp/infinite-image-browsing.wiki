@@ -1,5 +1,10 @@
 [跳到中文](#中文)
 # English
+## 2024-4-13
+### Add support for adding aliases to paths
+<img width="491" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/1a8597df-4821-4698-aa4a-134e5bd7b909">
+
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/65c4bbfa-7d43-465f-9c3e-ebdb0708cc69)
 ## 2024-3-28
 ### Support Keep Multi-selected
 
@@ -349,6 +354,11 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 # 中文
 
+## 2024-4-13
+### 支持给路径添加别名
+<img width="491" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/1a8597df-4821-4698-aa4a-134e5bd7b909">
+
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/65c4bbfa-7d43-465f-9c3e-ebdb0708cc69)
 
 ## 2024-3-28
 ### 支持保留多选
