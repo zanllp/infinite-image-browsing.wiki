@@ -1,5 +1,10 @@
 [跳到中文](#中文)
 # English
+## 2024-4-14
+### Added a Script for Folder Migration
+
+Details at: [Proper Folder Migration to Avoid Data Loss](https://github.com/zanllp/sd-webui-infinite-image-browsing/wiki/Proper-Folder-Migration-to-Avoid-Data-Loss---%E6%AD%A3%E7%A1%AE%E7%9A%84%E8%BF%81%E7%A7%BB%E6%96%87%E4%BB%B6%E5%A4%B9%E9%81%BF%E5%85%8D%E6%95%B0%E6%8D%AE%E4%B8%A2%E5%A4%B1)
+
 ## 2024-4-13
 ### Add support for adding aliases to paths
 <img width="491" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/1a8597df-4821-4698-aa4a-134e5bd7b909">
@@ -353,6 +358,10 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+## 2024-4-14
+### 添加了一个脚本用于文件夹迁移
+
+详情见：https://github.com/zanllp/sd-webui-infinite-image-browsing/wiki/Proper-Folder-Migration-to-Avoid-Data-Loss---%E6%AD%A3%E7%A1%AE%E7%9A%84%E8%BF%81%E7%A7%BB%E6%96%87%E4%BB%B6%E5%A4%B9%E9%81%BF%E5%85%8D%E6%95%B0%E6%8D%AE%E4%B8%A2%E5%A4%B1
 
 ## 2024-4-13
 ### 支持给路径添加别名
