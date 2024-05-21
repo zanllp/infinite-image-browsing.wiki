@@ -1,5 +1,10 @@
 [跳到中文](#中文)
 # English
+## 2024-5-21
+###  Added support for rename
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/1c71483b-6845-4103-9f4c-2c781426e00f)
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/ac618627-42f0-428d-a916-825baf128a2e)
+
 ## 2024-4-14
 ### Added a Script for Folder Migration
 
@@ -358,6 +363,11 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+# English
+## 2024-5-21
+### 支持重命名
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/1c71483b-6845-4103-9f4c-2c781426e00f)
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/ac618627-42f0-428d-a916-825baf128a2e)
 ## 2024-4-14
 ### 添加了一个脚本用于文件夹迁移
 
