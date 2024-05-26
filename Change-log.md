@@ -1,5 +1,8 @@
 [跳到中文](#中文)
 # English
+## 2024-5-26
+### Add folder cover preview functionality
+![@U1J}S KF8`OJH(T{J)_Q9](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/e96afefd-3f54-42eb-88e6-fddd25e5b1c3)
 ## 2024-5-21
 ###  Added support for rename
 ![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/1c71483b-6845-4103-9f4c-2c781426e00f)
@@ -363,7 +366,9 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
-# English
+## 2024-5-26
+### Add folder cover preview functionality
+![@U1J}S KF8`OJH(T{J)_Q9](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/e96afefd-3f54-42eb-88e6-fddd25e5b1c3)
 ## 2024-5-21
 ### 支持重命名
 ![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/1c71483b-6845-4103-9f4c-2c781426e00f)
