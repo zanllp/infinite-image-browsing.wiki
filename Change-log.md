@@ -1,5 +1,13 @@
 [跳到中文](#中文)
 # English
+## 2024-5-30
+### Support fast addition of tags to the specified search box
+
+
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/14e2b194-329e-494d-9c26-7deba3bcd3e3
+
+
+
 ## 2024-5-26
 ### Add folder cover preview functionality
 ![@U1J}S KF8`OJH(T{J)_Q9](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/e96afefd-3f54-42eb-88e6-fddd25e5b1c3)
@@ -366,6 +374,14 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+## 2024-5-30
+### 支持快速添加tag到指定搜索框
+
+
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/14e2b194-329e-494d-9c26-7deba3bcd3e3
+
+
+
 ## 2024-5-26
 ### 文件夹封面预览
 ![@U1J}S KF8`OJH(T{J)_Q9](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/e96afefd-3f54-42eb-88e6-fddd25e5b1c3)
