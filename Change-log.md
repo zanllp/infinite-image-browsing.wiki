@@ -1,5 +1,11 @@
 [跳到中文](#中文)
 # English
+## 2024-6-1
+### Add support for NovelAI
+
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/77c3842f-6c58-4920-b075-beb4d5ff0859)
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/04720dc0-2b8a-4656-8c8b-18e3548b8284)
+
 ## 2024-5-30
 ### Support fast addition of tags to the specified search box
 
@@ -374,6 +380,11 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+
+### 添加对NovelAI的支持
+
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/77c3842f-6c58-4920-b075-beb4d5ff0859)
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/04720dc0-2b8a-4656-8c8b-18e3548b8284)
 ## 2024-5-30
 ### 支持快速添加tag到指定搜索框
 
