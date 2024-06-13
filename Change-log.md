@@ -1,5 +1,10 @@
 [跳到中文](#中文)
 # English
+## 2024-6-13
+### Add support for StableSwarmUI
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/d646a962-1a9a-45fd-be3c-c574fa967fb4)
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/88e3e1a4-de59-42fa-953e-7223a9eea5e0)
+
 ## 2024-6-11
 ### Significant performance optimizations
 Scrolling is now much smoother in Walk mode
@@ -400,6 +405,12 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+
+## 2024-6-13
+### 支持StableSwarmUI
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/d646a962-1a9a-45fd-be3c-c574fa967fb4)
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/88e3e1a4-de59-42fa-953e-7223a9eea5e0)
+
 ## 2024-6-11
 ### 显著的性能优化
 在Walk模式下，滚动现在更加流畅
