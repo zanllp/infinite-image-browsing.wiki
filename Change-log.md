@@ -415,7 +415,6 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
-# English
 ## 2024-6-15
 ### 浮动面板增加全屏查看按钮
 <img width="1906" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/17a02fc0-2351-4778-886e-23d7e0783d18">
