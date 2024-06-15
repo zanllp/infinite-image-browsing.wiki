@@ -1,5 +1,13 @@
 [跳到中文](#中文)
 # English
+## 2024-6-15
+### Added full screen view button to floating  panel
+<img width="1906" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/17a02fc0-2351-4778-886e-23d7e0783d18">
+
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/73333e05-d51f-4ad1-8c3a-56ee41961e38)
+### added support for .avif
+<img width="788" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/6e2e2f65-6233-437e-88dd-380f046e9b93">
+
 ## 2024-6-13
 ### Add support for StableSwarmUI
 ![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/55039781-fd28-454a-8645-959a160bdfc9)
@@ -407,6 +415,14 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+# English
+## 2024-6-15
+### 浮动面板增加全屏查看按钮
+<img width="1906" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/17a02fc0-2351-4778-886e-23d7e0783d18">
+
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/73333e05-d51f-4ad1-8c3a-56ee41961e38)
+### 支持.avif
+<img width="788" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/6e2e2f65-6233-437e-88dd-380f046e9b93">
 
 ## 2024-6-13
 ### 支持StableSwarmUI
