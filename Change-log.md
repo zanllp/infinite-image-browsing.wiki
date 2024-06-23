@@ -1,5 +1,8 @@
 [跳到中文](#中文)
 # English
+## 2024-6-24
+### Implement automatic synchronization of global settings to the backend
+Related issue: https://github.com/zanllp/sd-webui-infinite-image-browsing/issues/509
 ## 2024-6-22
 ### Added support for pinnable search history records
 ![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/24a30b4d-5fb5-4429-830a-fcb9921ece7e)
@@ -422,6 +425,10 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+## 2024-6-24
+### Implement automatic synchronization of global settings to the backend
+Related issue: https://github.com/zanllp/sd-webui-infinite-image-browsing/issues/509
+
 
 ## 2024-6-22
 ### 添加了带固定功能的搜索历史
