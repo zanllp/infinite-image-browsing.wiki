@@ -426,8 +426,8 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 # 中文
 ## 2024-6-24
-### Implement automatic synchronization of global settings to the backend
-Related issue: https://github.com/zanllp/sd-webui-infinite-image-browsing/issues/509
+### 实现自动同步全局设置到后端
+相关issue: https://github.com/zanllp/sd-webui-infinite-image-browsing/issues/509
 
 
 ## 2024-6-22
