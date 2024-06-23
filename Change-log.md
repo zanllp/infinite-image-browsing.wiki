@@ -1,7 +1,7 @@
 [跳到中文](#中文)
 # English
 ## 2024-6-24
-### Implement automatic synchronization of global settings to the backend
+### Implemented automatic synchronization of global settings to the backend
 Related issue: https://github.com/zanllp/sd-webui-infinite-image-browsing/issues/509
 ## 2024-6-22
 ### Added support for pinnable search history records
