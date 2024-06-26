@@ -1,5 +1,12 @@
 [跳到中文](#中文)
 # English
+## 2024-6-27
+### Support for adjusting mask background opacity
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/ebf45564-0f95-4de4-86c0-f29984cb7adf)
+
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/691ee05f-ada7-4840-ac42-fee6eb6bbbf2)
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/c2f0e750-498b-4a78-880a-2aadc5b7cb7c)
+
 ## 2024-6-26
 ### Added experimental side-by-side layout for fullscreen image browsing
 ![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/9731a72a-4e1c-4be3-972b-65f708fec285)
@@ -432,6 +439,12 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+## 2024-6-27
+### 支持调整遮罩透明度
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/ebf45564-0f95-4de4-86c0-f29984cb7adf)
+
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/691ee05f-ada7-4840-ac42-fee6eb6bbbf2)
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/c2f0e750-498b-4a78-880a-2aadc5b7cb7c)
 
 ## 2024-6-26
 ### 新增全屏浏览时的实验性并排布局
