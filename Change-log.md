@@ -1,5 +1,12 @@
 [跳到中文](#中文)
 # English
+## 2024-6-26
+### Added experimental side-by-side layout for fullscreen image browsing
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/9731a72a-4e1c-4be3-972b-65f708fec285)
+
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/993bf6a9-f23e-4ade-91da-8ee44f99c496
+
+
 ## 2024-6-24
 ### Implemented automatic synchronization of global settings to the backend
 Related issue: https://github.com/zanllp/sd-webui-infinite-image-browsing/issues/509
@@ -425,6 +432,13 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+
+## 2024-6-26
+### 新增全屏浏览时的实验性并排布局
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/9731a72a-4e1c-4be3-972b-65f708fec285)
+
+https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/993bf6a9-f23e-4ade-91da-8ee44f99c496
+
 ## 2024-6-24
 ### 实现自动同步全局设置到后端
 相关issue: https://github.com/zanllp/sd-webui-infinite-image-browsing/issues/509
