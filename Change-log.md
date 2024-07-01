@@ -1,5 +1,10 @@
 [跳到中文](#中文)
 # English
+## 2024-7-1
+### Added 'Move To', 'Copy To', 'Copy File Path', and 'Open File Location in New Tab' to context menu
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/e28b2022-93ea-43b2-b255-9988303769bd)
+
+
 ## 2024-6-29
 ### Removed the restriction on deleting the first file in fullscreen preview, fixed potential issues with exiting via ESC, and added support for exiting by double-clicking an image.
 <img width="1895" alt="image" src="https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/b8d59b5c-9bfd-4281-8bb4-f8056834bf17">
@@ -442,6 +447,8 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+### 添加 移动到/ 复制到 / 复制文件路径 和在新标签页打开文件位置 到上下文菜单
+![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/e28b2022-93ea-43b2-b255-9988303769bd)
 
 ## 2024-6-29
 ### 去除全屏预览下第一个文件不能删除的限制，修复ESC可能无法退出，新增支持双击图片退出
