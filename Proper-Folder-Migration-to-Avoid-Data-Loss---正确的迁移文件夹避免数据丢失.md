@@ -1,5 +1,8 @@
 # Proper Folder Migration to Avoid Data Loss
-IIB uses absolute file paths as unique identifiers. If folders are directly moved, IIB will clean up corresponding records from the database when it finds the files inaccessible, leading to tag loss. To avoid this issue, use the migration script provided after moving folders.
+
+> 
+
+IIB uses absolute file paths as unique identifiers. If folders are directly moved, IIB will clean up corresponding records from the database when it finds the files inaccessible, leading to tag loss. To avoid this issue, you can directly use the drag-and-drop or move functionality in IIB, which can automatically detect changes to files and handle these tasks accordingly, Or use the migration script provided after moving folders.
 
 ## Direct Migration Using iib.db
 This method is suitable for immediate migration after moving the folder. Otherwise, it's recommended to migrate from a backup of the database file.
@@ -18,7 +21,7 @@ python migrate.py --old_dir="C:\Users\zanllp\Desktop\sd-save" --new_dir="D:\sd-s
 
 # 正确的迁移文件夹，避免数据丢失
 IIB使用文件的绝对路径作为唯一标识，如果直接移动文件夹那么IIB会在发现文件无法访问时会清理掉数据库中的对应记录，这就会造成tag丢失。
-为了避免这个问题，可以在迁移文件夹后使用我们提供的迁移脚本来完成后续的迁移工作。
+为了避免这个问题。你可以直接在IIB的拖拽或者移动功能IIB能够感知到文件的变化自动处理好这些事情。或者可以在迁移文件夹后使用我们提供的迁移脚本来完成后续的迁移工作。
 
 ## 直接使用iib.db进行迁移
 这种情况适用于在移动完文件夹后马上进行迁移，否则推荐从备份的数据库文件进行迁移。
