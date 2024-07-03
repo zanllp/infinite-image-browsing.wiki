@@ -1,5 +1,8 @@
 [跳到中文](#中文)
 # English
+# 2024-7-3
+## Implemented a simple plugin system that supports custom plugins
+I wrote a Pixiv plugin that allows you to view the image information of Pixiv images directly in IIB. If you are interested in this or need to write your own plugin, you can take a look at this https://github.com/zanllp/pixiv_iib_plugin
 ## 2024-7-1
 ### Added 'Move To', 'Copy To', 'Copy File Path', and 'Open File Location in New Tab' to context menu
 ![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/e28b2022-93ea-43b2-b255-9988303769bd)
@@ -447,6 +450,15 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+## 2024-7-3
+
+### 实现了个简单的插件系统，支持自定义插件
+
+我还写个Pixiv插件，可以直接在IIB里面看Pixiv图片的图形信息了。如果你对这个感兴趣，或者你需要写自己个插件，可以看看这个
+
+[插件](https://github.com/zanllp/pixiv_iib_plugin）
+
+## 2024-7-1
 ### 添加 移动到/ 复制到 / 复制文件路径 和在新标签页打开文件位置 到上下文菜单
 ![image](https://github.com/zanllp/sd-webui-infinite-image-browsing/assets/25872019/e28b2022-93ea-43b2-b255-9988303769bd)
 
