@@ -1,6 +1,6 @@
 [跳到中文](#中文)
 # English
-# 2024-7-3
+## 2024-7-3
 ## Implemented a simple plugin system that supports custom plugins
 I wrote a Pixiv plugin that allows you to view the image information of Pixiv images directly in IIB. If you are interested in this or need to write your own plugin, you can take a look at this https://github.com/zanllp/pixiv_iib_plugin
 ## 2024-7-1
