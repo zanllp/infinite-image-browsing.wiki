@@ -4,6 +4,7 @@
 ### Added WorkspaceSnapshot feature. Added support for customizing the startup page
 
 ![image](https://github.com/user-attachments/assets/127f7d61-22c0-4acd-8939-69558d1e2746)
+<img width="650" alt="image" src="https://github.com/user-attachments/assets/6c27cd9a-5933-4db2-99ca-b5051b122e2c">
 
 <img width="946" alt="image" src="https://github.com/user-attachments/assets/6fdc43e5-95cc-475c-90df-1f66f2f62825">
 
@@ -475,6 +476,7 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 ![image](https://github.com/user-attachments/assets/53e34866-8a93-41f0-bcbd-b01897374966)
+<img width="650" alt="image" src="https://github.com/user-attachments/assets/a64b396a-e129-4028-aa35-2db466950e23">
 
 
 ![image](https://github.com/user-attachments/assets/7df6dcd0-2a72-4b9b-b6f8-21be453d0261)
