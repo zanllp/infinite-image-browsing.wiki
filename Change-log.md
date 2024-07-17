@@ -1,5 +1,14 @@
 [跳到中文](#中文)
 # English
+## 2024-7-17
+### Implemented automatic refresh in walk mode
+
+It's important to note that if you scroll down too much, IIB will not automatically update. This is a consideration for performance reasons.
+
+https://github.com/user-attachments/assets/8526b66a-35c6-426f-8ca1-99cdd30b1bec
+
+
+
 ## 2024-7-15
 ### Added WorkspaceSnapshot feature. Added support for customizing the startup page
 
@@ -469,6 +478,13 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+
+## 2024-7-17
+### 实现了walk模式下的自动更新
+
+需要注意的是如果你向下滚动太多的话IIB将不会自动更新，这是出于性能的考虑
+
+https://github.com/user-attachments/assets/8526b66a-35c6-426f-8ca1-99cdd30b1bec
 
 
 ## 2024-7-15
