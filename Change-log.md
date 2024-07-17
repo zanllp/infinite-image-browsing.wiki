@@ -1,5 +1,9 @@
 [跳到中文](#中文)
 # English
+## 2024-7-18
+### Added polling refresh feature
+<img width="1069" alt="image" src="https://github.com/user-attachments/assets/0a1bef25-58f1-405d-91d2-ce2bde658a8d">
+
 ## 2024-7-17
 ### Implemented automatic refresh in walk mode
 
@@ -478,7 +482,9 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
-
+## 2024-7-18
+### 新增轮询刷新功能
+<img width="1069" alt="image" src="https://github.com/user-attachments/assets/0a1bef25-58f1-405d-91d2-ce2bde658a8d">
 ## 2024-7-17
 ### 实现了walk模式下的自动更新
 
