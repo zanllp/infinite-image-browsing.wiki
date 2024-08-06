@@ -1,5 +1,13 @@
 [跳到中文](#中文)
 # English
+## 2024-8-7
+### Add option to control comma display in generated information
+![image](https://github.com/user-attachments/assets/74952bba-19f7-4404-95bf-dff53751477a)
+
+## 2024-7-27
+### Add option to control auto-refresh
+![image](https://github.com/user-attachments/assets/1dd6a3b1-25a1-4a2b-9fda-7321fd751b6b)
+
 ## 2024-7-18
 ### Added polling refresh feature
 <img width="1069" alt="image" src="https://github.com/user-attachments/assets/0a1bef25-58f1-405d-91d2-ce2bde658a8d">
@@ -482,6 +490,18 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+
+## 2024-8-7
+### 添加选项控制生成信息面板的逗号
+![image](https://github.com/user-attachments/assets/1ce804e3-fab9-4578-a121-3c408a32edfa)
+
+
+## 2024-7-27
+### 添加选项来控制自动刷新
+![image](https://github.com/user-attachments/assets/18cb8af8-c642-41d8-9480-6a4f59255fc4)
+
+
+
 ## 2024-7-18
 ### 新增轮询刷新功能
 <img width="1069" alt="image" src="https://github.com/user-attachments/assets/0a1bef25-58f1-405d-91d2-ce2bde658a8d">
