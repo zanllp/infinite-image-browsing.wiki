@@ -1,5 +1,17 @@
 [跳到中文](#中文)
 # English
+## 2024-8-18
+### Add support for setting the current frame as the video cover
+
+<img width="1009" alt="image" src="https://github.com/user-attachments/assets/f8655a20-54bb-4606-adb2-d8dd770f23b4">
+
+![image](https://github.com/user-attachments/assets/9ca418b0-d16c-492c-aa16-d67f47209a21)
+
+
+### Add support for disabling sync to implement simple settings isolation mechanism, storing related data only in the browser
+![image](https://github.com/user-attachments/assets/b53df107-8e97-48ae-b2be-dd480f8309e8)
+
+
 ## 2024-8-7
 ### Add option to control comma display in generated information
 ![image](https://github.com/user-attachments/assets/74952bba-19f7-4404-95bf-dff53751477a)
@@ -490,6 +502,21 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+
+## 2024-8-18
+### 支持设置当前帧作为商品封面
+
+<img width="1009" alt="image" src="https://github.com/user-attachments/assets/f8655a20-54bb-4606-adb2-d8dd770f23b4">
+
+![image](https://github.com/user-attachments/assets/9ca418b0-d16c-492c-aa16-d67f47209a21)
+
+
+### 支持关闭同步，以实现简单的设置隔离机制，仅在浏览器中存储相关数据
+
+![image](https://github.com/user-attachments/assets/0cab4ee6-1682-43d3-af00-e68f9e7b7f7f)
+
+
+
 
 ## 2024-8-7
 ### 添加选项控制生成信息面板的逗号
