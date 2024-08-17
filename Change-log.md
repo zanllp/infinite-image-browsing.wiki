@@ -504,7 +504,7 @@ Triggered under the same circumstances as above, there will be a button to updat
 # 中文
 
 ## 2024-8-18
-### 支持设置当前帧作为商品封面
+### 支持设置当前帧作为视频封面
 
 <img width="1009" alt="image" src="https://github.com/user-attachments/assets/f8655a20-54bb-4606-adb2-d8dd770f23b4">
 
