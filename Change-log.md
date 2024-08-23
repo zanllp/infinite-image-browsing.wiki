@@ -1,5 +1,9 @@
 [跳到中文](#中文)
-# English
+# English 
+## 2024-8-24
+### iib_app_cli: a precompiled command-line version
+![image](https://github.com/user-attachments/assets/5374db2b-9633-4106-907f-730eaf186ac7)
+
 ## 2024-8-18
 ### Add support for setting the current frame as the video cover
 
@@ -503,6 +507,9 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 # 中文
 
+## 2024-8-24
+### iib_app_cli: 预编译的命令行版本
+![image](https://github.com/user-attachments/assets/5374db2b-9633-4106-907f-730eaf186ac7)
 ## 2024-8-18
 ### 支持设置当前帧作为视频封面
 
