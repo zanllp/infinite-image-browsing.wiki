@@ -1,5 +1,11 @@
 [跳到中文](#中文)
 # English 
+## 2024-9-7
+###  Add quick entry for custom tags in more places
+![image](https://github.com/user-attachments/assets/2577d677-1617-4c17-8dd5-ff9fe50d0ca6)
+![image](https://github.com/user-attachments/assets/736cfd2d-bea5-4892-a0fd-e9fa2a11bc14)
+
+
 ## 2024-8-24
 ### iib_app_cli: a precompiled command-line version
 ![image](https://github.com/user-attachments/assets/5374db2b-9633-4106-907f-730eaf186ac7)
@@ -506,6 +512,13 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+## 2024-9-7
+### 添加更多自定义tag的入口
+![image](https://github.com/user-attachments/assets/2577d677-1617-4c17-8dd5-ff9fe50d0ca6)
+![image](https://github.com/user-attachments/assets/736cfd2d-bea5-4892-a0fd-e9fa2a11bc14)
+
+
+
 
 ## 2024-8-24
 ### iib_app_cli: 预编译的命令行版本
