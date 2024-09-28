@@ -1,5 +1,11 @@
 [跳到中文](#中文)
 # English 
+## 2024-9-28
+### Add support for custom tag colors
+
+https://github.com/user-attachments/assets/bf80fcea-fbcf-4fb8-bba4-16063763d6a9
+
+
 ## 2024-9-7
 ###  Add quick entry for custom tags in more places
 ![image](https://github.com/user-attachments/assets/2577d677-1617-4c17-8dd5-ff9fe50d0ca6)
@@ -512,6 +518,12 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+## 2024-9-28
+### 支持自定义tag颜色
+
+https://github.com/user-attachments/assets/bf80fcea-fbcf-4fb8-bba4-16063763d6a9
+
+
 ## 2024-9-7
 ### 添加更多自定义tag的入口
 ![image](https://github.com/user-attachments/assets/2577d677-1617-4c17-8dd5-ff9fe50d0ca6)
