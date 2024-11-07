@@ -1,5 +1,13 @@
 [跳到中文](#中文)
 # English 
+## 2024-11-7
+
+### Add support for categorizing and displaying custom tags alphabetically by first letter
+
+![image](https://github.com/user-attachments/assets/0bdc0f02-71ed-4c40-b544-a798fb47eca9)
+
+
+
 ## 2024-9-28
 ### Add support for custom tag colors
 
@@ -518,6 +526,14 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+
+## 2024-11-7
+
+### 自定义tag支持以首字母分类排列展示
+
+![image](https://github.com/user-attachments/assets/0bdc0f02-71ed-4c40-b544-a798fb47eca9)
+
+
 ## 2024-9-28
 ### 支持自定义tag颜色
 
