@@ -1,5 +1,10 @@
 [跳到中文](#中文)
 # English 
+## 2025-5-26  
+### Added TikTok-Like view for viewing videos and images
+
+![image](https://github.com/user-attachments/assets/3019cf35-319c-47a1-a620-8aac9558b11b)
+
 ## 2024-11-7
 
 ### Add support for categorizing and displaying custom tags alphabetically by first letter
@@ -526,6 +531,9 @@ Triggered under the same circumstances as above, there will be a button to updat
 
 
 # 中文
+## 2025-5-26
+### 新增了tiktok视图用于查看视频和图片
+![image](https://github.com/user-attachments/assets/3019cf35-319c-47a1-a620-8aac9558b11b)
 
 ## 2024-11-7
 
