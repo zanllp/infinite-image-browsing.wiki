@@ -1,1 +1,1 @@
-[Change log click here](https://github.com/zanllp/sd-webui-infinite-image-browsing/blob/main/change.log.md) 
+[Change log click here](https://github.com/zanllp/infinite-image-browsing/blob/main/CHANGELOG.md) 
